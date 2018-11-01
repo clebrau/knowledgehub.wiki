@@ -1,6 +1,6 @@
 Immigration and machine learning seem like two completely different segmented topics, but they are able to go hand-in-hand as society progresses. [PassRight](https://passright.com/) is a company that is taking the reigns on the developments that artificial intelligence can bring to the US immigration process. 
 
-**Why We Need A New Immigration System **
+**Why We Need A New Immigration System**
 
 ![](https://i.imgur.com/MBewvSQ.png)
  
@@ -10,7 +10,7 @@ With tech advancing, most industries are changing for the better. We can do ever
 
 PassRight works towards [automating](https://www.newscientist.com/article/2178388-ais-are-being-tested-to-see-how-well-they-understand-our-thoughts/) every step of the process so that it goes as smoothly as possible. Since they use such a refined type of technology, they make the process more thorough while making it safer, faster and more efficient. They help immigrants with every step along the way towards a U.S. citizenship with their user-friendly, automated process. 
 
-**PassRight Does More than Just Immigration **
+**PassRight Does More than Just Immigration**
  
 ![](https://i.imgur.com/6ydcehG.png)
 
